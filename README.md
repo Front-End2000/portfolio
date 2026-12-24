@@ -24,12 +24,13 @@ The testimonials are sample text. Search for `id="testimonials"` to replace them
 
 ## Brand
 
-A hand-drawn journey from the beach, up the mountain and above the clouds. Every question ends in an orange dot.
+A hand-drawn journey from the beach, up the mountain and above the clouds. Every title ends in an orange dot.
 
 - **Symbol:** a sketched question mark with an orange dot. On Home the dot is the sun above the mountains, on About it holds Kiel's face, and at the end of most pages it sets into the sea.
 - **Journey:** beach (started with data), mountain (a friend's app), above the clouds (leading design). An orange dotted trail connects them.
 - **Sidekick:** a capybara with an orange scarf.
+- **Traveller:** Kiel himself, drawn from a photo.
 - **Logo:** `kiel`, with an orange dot on the i.
 - **Colors:** navy `#0b1f4d` ink on white, orange `#ff951f`, yellow highlight `#ffd27a`, sand `#ffeccb`, sea `#dbe7fb`.
 - **Type:** Shantell Sans for titles and buttons, Schibsted Grotesk for reading.
-- **Voice:** section titles are the questions a client would ask. The text answers them.
+- **Voice:** Kiel always says "I" and the visitor is always "you". Questions are only ones Kiel asks the visitor.
