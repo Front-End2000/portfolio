@@ -32,5 +32,6 @@ A hand-drawn journey from the beach, up the mountain and above the clouds. Every
 - **Traveller:** Kiel himself, his photo cut out like a paper sticker.
 - **Logo:** `kiel`, with an orange dot on the i.
 - **Colors:** navy `#0b1f4d` ink on white, orange `#ff951f`, yellow highlight `#ffd27a`, sand `#ffeccb`, sea `#dbe7fb`.
+- **Night mode:** the sun becomes the moon. It follows the visitor's device until they use the switch in the header.
 - **Type:** Shantell Sans for titles and buttons, Schibsted Grotesk for reading.
 - **Voice:** Kiel always says "I" and the visitor is always "you". Questions are only ones Kiel asks the visitor.
