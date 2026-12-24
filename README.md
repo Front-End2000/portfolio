@@ -29,7 +29,7 @@ A hand-drawn journey from the beach, up the mountain and above the clouds. Every
 - **Symbol:** a sketched question mark with an orange dot. On Home the dot is the sun above the mountains, on About it holds Kiel's face, and at the end of most pages it sets into the sea.
 - **Journey:** beach (started with data), mountain (a friend's app), above the clouds (leading design). An orange dotted trail connects them.
 - **Sidekick:** a capybara with an orange scarf.
-- **Traveller:** Kiel himself, drawn from a photo.
+- **Traveller:** Kiel himself, his photo cut out like a paper sticker.
 - **Logo:** `kiel`, with an orange dot on the i.
 - **Colors:** navy `#0b1f4d` ink on white, orange `#ff951f`, yellow highlight `#ffd27a`, sand `#ffeccb`, sea `#dbe7fb`.
 - **Type:** Shantell Sans for titles and buttons, Schibsted Grotesk for reading.
