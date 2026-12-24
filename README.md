@@ -1,4 +1,4 @@
-# Ezekiel Vasquez, portfolio
+# Kiel, portfolio
 
 A small website with no build step. `index.html` holds every page.
 
@@ -26,8 +26,8 @@ The testimonials are sample text. Search for `id="testimonials"` to replace them
 
 Every question ends in an orange dot.
 
-- **Symbol:** a question mark with an orange dot. On Home, the dot holds Ezekiel's face.
-- **Logo:** `ezekiel`, with an orange dot on the i.
+- **Symbol:** a question mark with an orange dot. On Home, the dot holds Kiel's face.
+- **Logo:** `kiel`, with an orange dot on the i.
 - **Colors:** navy `#0b1f4d`, white, orange `#ff951f`. Orange is only for the dot, buttons and highlights.
 - **Type:** Schibsted Grotesk.
 - **Voice:** section titles are the questions a client would ask. The text answers them.
