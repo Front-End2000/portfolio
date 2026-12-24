@@ -10,7 +10,7 @@ Open `index.html` and search for `const EMAIL`. These settings sit together ther
 |---|---|
 | `EMAIL` | Your public email address |
 | `LINKEDIN` | The full link to your profile |
-| `FORM_URL` | Uses FormSubmit, which emails you every message. It needs one activation: send a message from the live site, then click the link FormSubmit emails you. After that you can swap your address for the private code they give you |
+| `FORM_KEY` | The access key from web3forms.com, which emails you every message. While it is empty, the form opens the visitor's email app with the message ready |
 | `RESUME` | Your resume PDF. Replace the file and keep the same name to update it |
 | `PHOTO` | Your main photo, for example `img/me.jpg`. It fills the orange dot on About. A square picture works best |
 | `PHOTOS` | Up to three pictures for the story on the About page: an early dashboard, your first app, your team |

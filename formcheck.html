@@ -1,9 +1,2 @@
-<!DOCTYPE html><meta charset="utf-8"><meta name="robots" content="noindex"><title>Form check</title>
-<button id="a">JSON</button> <button id="b">Form data</button>
-<form method="POST" action="https://formsubmit.co/ezekiel.vasquez.ladop@gmail.com"><input type="hidden" name="name" value="Form test"><input type="hidden" name="email" value="ezekiel.vasquez.ladop@gmail.com"><input type="hidden" name="message" value="Test from Claude to check the portfolio contact form."><button>Plain</button></form><pre id="o"></pre>
-<script>
-const U='https://formsubmit.co/ajax/ezekiel.vasquez.ladop@gmail.com',d={name:'Form test',email:'ezekiel.vasquez.ladop@gmail.com',message:'Test from Claude to check the portfolio contact form.'};
-const run=async(n,o)=>{const t=performance.now();let m;try{const r=await fetch(U,o);m=r.status+' '+(await r.text()).slice(0,500)}catch(e){m='ERROR '+e.name+' '+e.message}document.getElementById('o').textContent+=n+' '+Math.round(performance.now()-t)+' ms: '+m+'\n'};
-a.onclick=()=>run('json',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(d)});
-b.onclick=()=>{const f=new FormData();for(const k in d)f.append(k,d[k]);run('form',{method:'POST',headers:{Accept:'application/json'},body:f})};
-</script>
+<!DOCTYPE html><meta charset="utf-8"><meta name="robots" content="noindex"><title>Form check</title><button id="a">Check speed</button><pre id="o"></pre>
+<script>a.onclick=async()=>{const t=performance.now();let m;try{const r=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({access_key:'00000000-0000-0000-0000-000000000000',name:'Form test',email:'test@example.com',message:'Speed check'})});m=r.status+' '+(await r.text()).slice(0,300)}catch(e){m='ERROR '+e.message}o.textContent+=Math.round(performance.now()-t)+' ms: '+m+'\n'}</script>

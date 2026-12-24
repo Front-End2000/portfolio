@@ -291,7 +291,7 @@ footer .btn.line,footer .btn.line:hover{color:#fff;background:none;border:0;rota
 // Fill these in and every button on the site updates.
 const EMAIL = 'ezekiel.vasquez.ladop@gmail.com';
 const LINKEDIN = 'https://www.linkedin.com/in/ezekiel-vasquez';
-const FORM_URL = 'https://formsubmit.co/ajax/' + EMAIL;  // FormSubmit emails you each message. After you activate it, you can swap your address here for the private code they send
+const FORM_KEY = '';  // access key from web3forms.com. Made to be public, so it is safe here. Empty: the form opens the visitor's email app
 const PHOTO = '';    // for example img/me.jpg, fills the orange dot on Home and About
 // Pictures for the three story cards on the About page, in order: early dashboard, first app, team
 const PHOTOS = [];
@@ -330,16 +330,21 @@ all('[data-form]').forEach(form => {
     const bad = fields.filter(f => !check(f)); if (bad.length) return bad[0].focus();
     const d = Object.fromEntries(fields.map(f => [f.name, f.value.trim()]));
     if (form.elements._honey.value) return;
-    const mail = 'mailto:' + EMAIL + '?subject=' + encodeURIComponent('Portfolio message from ' + d.name) + '&body=' + encodeURIComponent(d.message + '\n\n' + d.name + '\n' + d.email);
+    const subject = 'Portfolio message from ' + d.name, text = d.message + '\n\n' + d.name + '\n' + d.email, q = encodeURIComponent;
+    const mail = 'mailto:' + EMAIL + '?subject=' + q(subject) + '&body=' + q(text);
+    const link = (t, h, n) => { const a = document.createElement('a'); a.textContent = t; a.href = h; if (n) { a.target = '_blank'; a.rel = 'noopener' } return a };
+    const gmail = () => link('Open it in Gmail', 'https://mail.google.com/mail/?view=cm&fs=1&to=' + EMAIL + '&su=' + q(subject) + '&body=' + q(text), 1);
+    if (!FORM_KEY) {
+      link('', mail).click();
+      return note.replaceChildren('Your message is ready in your email app. Press send there. Nothing opened? ', gmail(), ' or write to ' + EMAIL + '.');
+    }
     send.disabled = true; send.textContent = 'Sending...'; note.textContent = '';
     try {
-      const r = await fetch(FORM_URL, { method: 'POST', signal: AbortSignal.timeout(20000), headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify({ ...d, _subject: 'Portfolio message from ' + d.name, _template: 'table' }) });
-      const a = await r.json();
-      if (!r.ok || String(a.success) !== 'true') throw 0;
-      form.reset(); note.textContent = 'Thank you! Your message is on its way. I’ll reply by email.';
+      const r = await fetch('https://api.web3forms.com/submit', { method: 'POST', signal: AbortSignal.timeout(10000), headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify({ access_key: FORM_KEY, ...d, subject, from_name: 'Kiel portfolio' }) });
+      if (!(await r.json()).success) throw 0;
+      form.reset(); note.textContent = 'Thank you! I got your message and I’ll reply by email.';
     } catch {
-      const a = document.createElement('a'); a.href = mail; a.textContent = 'Send it from your email app';
-      note.replaceChildren('Your message didn’t go through, but it’s still here. ', a, ' or write to ' + EMAIL + '.');
+      note.replaceChildren('Your message didn’t go through, but it’s still here. ', link('Send it from your email app', mail), ', ', gmail(), ' or write to ' + EMAIL + '.');
     }
     send.disabled = false; send.textContent = 'Send message';
   });
