@@ -20,14 +20,16 @@ The testimonials are sample text. Search for `id="testimonials"` to replace them
 ## Folders
 
 - `img/` pictures and app screens
-- `fonts/` Schibsted Grotesk, under the SIL Open Font License
+- `fonts/` Shantell Sans and Schibsted Grotesk, both under the SIL Open Font License
 
 ## Brand
 
-Every question ends in an orange dot.
+A hand-drawn journey from the beach, up the mountain and above the clouds. Every question ends in an orange dot.
 
-- **Symbol:** a question mark with an orange dot. On Home, the dot holds Kiel's face.
+- **Symbol:** a sketched question mark with an orange dot. On Home the dot holds Kiel's face. At the end of each page it sets into the sea.
+- **Journey:** beach (started with data), mountain (a friend's app), above the clouds (leading design). An orange dotted trail connects them.
+- **Sidekick:** a capybara with an orange scarf.
 - **Logo:** `kiel`, with an orange dot on the i.
-- **Colors:** navy `#0b1f4d`, white, orange `#ff951f`. Orange is only for the dot, buttons and highlights.
-- **Type:** Schibsted Grotesk.
+- **Colors:** navy `#0b1f4d` ink on white, orange `#ff951f`, yellow highlight `#ffd27a`, sand `#ffeccb`, sea `#dbe7fb`.
+- **Type:** Shantell Sans for titles and buttons, Schibsted Grotesk for reading.
 - **Voice:** section titles are the questions a client would ask. The text answers them.
